@@ -73,10 +73,10 @@ Identificamos que la "zona de peligro" se encuentra en los primeros **6 meses**.
 ---
 
 ## 🚀 Cómo ejecutar el proyecto
-1. Clona este repositorio: `git clone https://github.com/tu-usuario/nombre-repo.git`
+1. Clona este repositorio: `git clone https://github.com/Vitoro42/TelecomX_LATAM_Parte1`
 2. Instala las dependencias: `pip install pandas requests matplotlib seaborn`
 3. Ejecuta el Jupyter Notebook o el script principal.
 
 ---
-**Análisis realizado por:** [Tu Nombre]  
-**LinkedIn:** [Tu Perfil]
+**Análisis realizado por:** Victor Rubilar  
+**LinkedIn:** www.linkedin.com/in/victor-rubilar-inostroza
